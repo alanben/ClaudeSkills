@@ -9,6 +9,9 @@ PowerPoint presentation manipulation using Aspose.Slides for .NET.
 ### dotnet-cqrs-api
 Building .NET APIs using CQRS pattern with MediatR, FluentValidation, and Carter modules.
 
+### extract-knowledge-graph
+Extract the business knowledge embedded in a code base into a language-neutral knowledge graph of markdown files, for a whole system or one area, ahead of modernisation.
+
 ### maker
 Generate .NET Core data API code from model definitions using Maker XML specification.
 
